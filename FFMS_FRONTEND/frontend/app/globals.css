@@ -816,6 +816,12 @@ select.input { cursor: pointer; }
   border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
 }
 
+.landing-page-container header,
+[data-ui="glass"] .landing-page-container header {
+  background: #ffffff !important;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8) !important;
+}
+
 [data-ui="glass"] .sidebar-link:hover {
   background: var(--sidebar-hover-bg) !important;
 }
